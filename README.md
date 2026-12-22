@@ -177,7 +177,7 @@ Please update this entry with the final volume, pages, and DOI after the version
 
 ## License and Data Use
 
-The code is provided for academic research. A formal software license file is not included in the current repository snapshot; contact the authors before redistribution or commercial use. Dataset users must also comply with the terms of the original remote-sensing imagery providers.
+Original work in this repository is licensed under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE). Third-party code, data, and other materials remain subject to their respective licenses. Dataset users must also comply with the terms of the original remote-sensing imagery providers.
 
 ## Contact
 
