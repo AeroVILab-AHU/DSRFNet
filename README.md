@@ -8,6 +8,7 @@
   <a href="#citation"><img src="https://img.shields.io/badge/ISPRS%20JPRS-Accepted-2ea44f" alt="Accepted by ISPRS Journal of Photogrammetry and Remote Sensing"></a>
   <a href="https://pytorch.org/"><img src="https://img.shields.io/badge/PyTorch-Implementation-EE4C2C?logo=pytorch&logoColor=white" alt="PyTorch implementation"></a>
   <a href="https://github.com/xiaobing-min/DSRFNet"><img src="https://img.shields.io/badge/Code-GitHub-181717?logo=github" alt="GitHub repository"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MITNC--1.0-red.svg" alt="License: MITNC-1.0"></a>
 </p>
 
 Official PyTorch implementation of **DSRF-Net** and data-access instructions for **Foggy-UAVCD**.
